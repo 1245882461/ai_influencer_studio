@@ -1,0 +1,6 @@
+{
+  "main_prompt_cn": "原创虚构成年女性角色，23-26岁，清秀自然的小脸，柔和下颌，亲和微笑，黑棕色长发，空气刘海，自然微卷，清透自然妆，白衬衫或浅色针织，干净日常风，自然光，小红书生活摄影风格。不对应任何现实真人。",
+  "main_prompt_en": "An original fictional adult female character, 23-26 years old, with a soft natural face, gentle jawline, friendly smile, long dark brown hair, airy bangs, natural loose waves, clean natural makeup, white shirt or light knitwear, fresh everyday style, soft natural light, realistic lifestyle photography style. She does not resemble any real person.",
+  "negative_prompt_cn": "不要明星脸，不要像任何现实真人，不要过度网红脸，不要浓妆，不要整容感，不要低俗性感，不要未成年感，不要多人同框，不要复杂背景，不要品牌logo，不要水印，不要文字乱码，不要畸形手指，不要五官变形，不要脸部不一致。",
+  "negative_prompt_en": "no celebrity face, no resemblance to any real person, no overdone influencer face, no heavy makeup, no plastic surgery look, no sexualized pose, no underage look, no multiple people, no complex background, no brand logo, no watermark, no garbled text, no deformed fingers, no distorted facial features, no inconsistent face"
+}

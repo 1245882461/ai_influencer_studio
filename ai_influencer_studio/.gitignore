@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/
+.DS_Store
+
+packages/*
+!packages/.gitkeep
